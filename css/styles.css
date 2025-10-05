@@ -31,6 +31,7 @@ body {
   gap: 20px;
   margin: 0 auto;
   max-width: 1200px;
+  width: 100%;
 }
 
 .container-port {
@@ -367,9 +368,16 @@ nav a.active {
       "name  name"
       "nav   nav"
       "fact1 fact2"
-      "fact3 fact3"
-      "fact5 fact5"
+      "fact3 fact4"
+      "fact5 fact6"
       "footer footer";
+  }
+
+  nav {
+    flex-wrap: wrap;
+  }
+  .cv-card {
+    padding: 1rem;
   }
 
   .container-cv {
@@ -415,10 +423,22 @@ nav a.active {
       "fact1"
       "fact2"
       "fact3"
+      "fact4"
       "fact5"
+      "fact6"
       "footer";
   }
 
+  .huge-header {
+    font-size: clamp(2rem, 9vw, 3rem);
+  }
+  .cv-card > img {
+    aspect-ratio: 16 / 10;
+  }
+  .enter-button {
+    width: 100%;
+    text-align: center;
+  }
   .container-cv {
     grid-template-columns: 1fr;
     grid-template-areas:
